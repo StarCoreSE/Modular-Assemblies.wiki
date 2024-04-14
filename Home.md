@@ -11,6 +11,8 @@ _Client Mod_ - A mod that uses Modular Assemblies to function.
 _Modular API_ - The standardized set of instructions that Client Mods can give to Modular Assemblies.  
 _Modular Definition_ - The standardized blueprint for an Assembly - used by Client Mods.  
 
+***
+
 # Quick Links
 ### Players and Server Owners
 [Using Modular Assemblies](...)  
