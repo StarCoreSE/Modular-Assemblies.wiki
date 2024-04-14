@@ -1,21 +1,18 @@
-# **Main**
-* **[[Home]]**
-* **[[FAQ]]**
+# **Players and Server Owners**
+* **[[Using Modular Assemblies]]**
+* **[[Client Mod List]]**
 
-## **Mod Info**
-* **[[Heart Mod]]**
-* **[[Demo Mod]]**
-* **[[Modular Blocks Framework Mod]]**
+## **Modders**
+* **[[Your First Mod]]**
+* **[[Getting started with Modular Assemblies]]**
+* **[[Modular API]]**
+* **[[Example Mod Walkthrough]]**
 
 ## **Creation/Modding/HOW DO I MAKE A GUN**
 * **[[Quick Overview]]**
 * **[[Fixed Weapon From Scratch]]**
 * **[[Turret From Scratch]]**
 * **[[Advanced]]**
-
-## **Contributing**
-* **[[Contribution Guide]]**
-* **[[Class-By-Class Code Breakdown]]**
 
 ## **Other Links**
 * **[Discord](https://www.discord.gg/starcore)**
