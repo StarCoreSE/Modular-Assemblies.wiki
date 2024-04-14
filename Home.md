@@ -16,7 +16,7 @@ _Modular Definition_ - The standardized blueprint for an Assembly - used by Clie
 # Quick Links
 ### Players and Server Owners
 [Using Modular Assemblies](...)  
-[Client Mods](...)  
+[Client Mod List](...)  
 ### Modders
 [Your First Mod](...)  
 [Getting Started with Modular Assemblies](...)  
