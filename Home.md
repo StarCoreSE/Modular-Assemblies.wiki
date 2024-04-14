@@ -9,8 +9,8 @@ Have any questions, comments, concerns, or general feedback? [Create an issue](h
 # Terms
 _Assembly_ - A set of blocks that are connected together.  
 _Client Mod_ - A mod that uses Modular Assemblies to function.  
-_Modular API_ - A standardized set of instructions that Client Mods can give to Modular Assemblies.  
-_Modular Definition_ - A standardized blueprint for an Assembly.  
+_Modular API_ - The standardized set of instructions that Client Mods can give to Modular Assemblies.  
+_Modular Definition_ - The standardized blueprint for an Assembly - used by Client Mods.  
 
 # Quick Links
 ### Players and Server Owners
