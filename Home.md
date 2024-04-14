@@ -1,10 +1,9 @@
-Welcome to the Modular-Assemblies wiki!
-
-***
-
+Welcome to the Modular Assemblies wiki!
 
 Here you will find an introduction to using the Modular Assemblies framework - a mod that sets out to put the "Engineer" back into "Space Engineers".  
 Have any questions, comments, concerns, or general feedback? [Create an issue](https://github.com/StarCoreSE/Modular-Assemblies/issues/new/choose) or [join the discord](https://discord.gg/starcore) to get in contact with the authors.
+
+***
 
 # Terms
 _Assembly_ - A set of blocks that are connected together.  
