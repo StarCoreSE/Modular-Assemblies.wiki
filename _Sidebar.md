@@ -5,7 +5,7 @@
 ## **Modders**
 * **[[Your First Mod]]**
 * **[[Getting started with Modular Assemblies]]**
-* **[[Modular API]]**
+* **[[The Modular API]]**
 * **[[Example Mod Walkthrough]]**
 
 ## **Contributors**
