@@ -9,7 +9,7 @@ To update your version of the DefinitionApi, copy the entire [latest API version
 # API Reference
 All public methods are explained in the DefinitionApi's included documentation, but this reference will provide more details and give examples.
 
-## API Metainfo
+## API Meta
 <table>
 	<tr>
 		<td>Object</td><td>Description</td><td>Example</td>
@@ -241,6 +241,66 @@ void AssemblyClosed(int assemblyId)
 if (buttonPressed)
 {
 	defApi.RecreateAssembly(anAssemblyId);
+}
+```
+
+</td>
+	</tr>
+</table>
+
+## Per-Part Methods
+
+<table>
+	<tr>
+		<td>Object</td><td>Description</td><td>Example</td>
+	</tr>
+	<tr>
+<td>
+
+`IMyCubeBlock[] GetConnectedBlocks(IMyCubeBlock partBlockId, string definition, bool useCached = true)`
+
+</td>
+<td>Returns an array of parts connected to a given block. Use the `definition` parameter to select which definition name to check.<br>Note - setting useCached to false will slightly improve performance, but can be unreliable when multithreading.</td>
+<td>
+
+```cs
+IMyCubeBlock[] neighborBlocks = defApi.GetConnectedBlocks(baseBlock, "Modular_Fusion");
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`int GetContainingAssembly(IMyCubeBlock blockPart, string definition)`
+
+</td>
+<td>Returns the ID of the assembly containing a given part, or -1 if no assembly was found. Use the `definition` parameter to select which definition name to check.</td>
+<td>
+
+```cs
+if (defApi.GetContainingAssembly(aBlock, "Modular_Fusion") != -1)
+{
+	ShowNotification("The block is in an assembly!");
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RecreateConnections(IMyCubeBlock blockPart, string definition)`
+
+</td>
+<td>Removes a part from its assembly and queues it for a connection check.<br>This can split assemblies temporarily, and often results in no net change.</td>
+<td>
+
+```cs
+if (defApi.GetContainingAssembly(aBlock, "Modular_Fusion") == -1)
+{
+	ShowNotification("The block is not in an assembly!");
+	defApi.RecreateConnections(aBlock, "Modular_Fusion");
 }
 ```
 
