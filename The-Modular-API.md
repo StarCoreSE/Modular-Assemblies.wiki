@@ -81,3 +81,44 @@ public override void UpdateAfterSimulation()
 </td>
 	</tr>
 </table>
+
+## Global Assembly Methods
+
+<table>
+	<tr>
+		<td>Object</td><td>Description</td><td>Example</td>
+	</tr>
+	<tr>
+<td>
+
+`IMyCubeBlock[] GetAllParts()`
+
+</td>
+<td>Returns an array of all blocks in the world with AssemblyParts.</td>
+<td>
+
+```cs
+foreach (IMyCubeBlock block in defApi.GetAllParts())
+{
+    // Do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`int[] GetAllAssemblies()`
+
+</td>
+<td>Returns an array of all PhysicalAssembly ids in the world..</td>
+<td>
+
+```cs
+ShowNotification($"{defApi.GetAllAssemblies().Count} assemblies registered.");
+```
+
+</td>
+	</tr>
+</table>
