@@ -1,7 +1,7 @@
 <table class="images" width="100%"  style="border:0px solid white; width:100%;">
     <tr style="border: 0px;">
         <td width="80%" style="border:0px; width:80%">
-            <h2>Modular Assemblies Wiki</h2>
+            <h3>Modular Assemblies Wiki</h3>
             <a href="https://github.com/StarCoreSE/Modular-Assemblies/wiki">https://github.com/StarCoreSE/Modular-Assemblies/wiki</a>
         </td>
         <td width="20%" style="border:0px; width:20%">
