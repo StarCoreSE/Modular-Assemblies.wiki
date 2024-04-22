@@ -4,7 +4,7 @@ The Modular Assemblies Definition API (DefinitionApi from here on) is the beatin
 While the DefinitionApi is [best used in the template](), it can also be used standalone in your mods. The standalone installation guide [can be found here.]() The template provides a simple project structure for using Modular Assemblies as the focus of your mod and will automatically handle loading your definitions, whereas the standalone DefinitionApi gives you more flexibility in using the framework exactly how your mod demands.
 
 # Updating
-To update your version of the DefinitionApi, copy the entire [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/DefinitionApi.cs) into your existing API file and check for broken references.
+To update your version of the DefinitionApi, copy the entire [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/DefinitionApi.cs) into your existing DefinitionApi.cs file and check for broken references.
 
 # API Reference
 All public methods are explained in the DefinitionApi's included documentation, but this reference will provide more details and give examples.
