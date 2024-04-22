@@ -122,3 +122,128 @@ ShowNotification($"{defApi.GetAllAssemblies().Count} assemblies registered.");
 </td>
 	</tr>
 </table>
+
+## Per-Assembly Methods
+
+<table>
+	<tr>
+		<td>Object</td><td>Description</td><td>Example</td>
+	</tr>
+	<tr>
+<td>
+
+`IMyCubeBlock[] GetMemberParts(int assemblyId)`
+
+</td>
+<td>Returns an array of all member blocks in a given assembly.</td>
+<td>
+
+```cs
+void RenameBlocksInAssembly(int assemblyId)
+{
+	foreach (IMyCubeBlock block in defApi.GetMemberParts(assemblyId))
+	{
+		block.DisplayNameText += $" [ASM {assemblyId}]";
+	}
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`IMyCubeBlock GetBasePart(int assemblyId)`
+
+</td>
+<td>Returns the base part of a given assembly. If no base part is defined or the assembly does not exist, returns null.</td>
+<td>
+
+```cs
+long GetAssemblyOwner(int assemblyId)
+{
+    IMyCubeBlock baseBlock = defApi.GetBasePart(assemblyId);
+    return baseBlock.OwnerId;
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`IMyCubeGrid GetAssemblyGrid(int assemblyId)`
+
+</td>
+<td>Returns the grid a given assembly is built on, or null if the assembly is not found.</td>
+<td>
+
+```cs
+defApi.GetAssemblyGrid(anAssemblyId)?.SetPosition(Vector3D.Zero);
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void AddOnAssemblyClose(Action<int> action)`
+
+</td>
+<td>Registers an Action triggered on assembly removal. The action is run with the Assembly's ID as an argument.</td>
+<td>
+
+```cs
+defApi.AddOnAssemblyClose(AssemblyClosed);
+
+// elsewhere
+// This method will be triggered when an assembly is closed.
+void AssemblyClosed(int assemblyId)
+{
+	ShowNotification($"Assembly {assemblyId} closed.");
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RemoveOnAssemblyClose(Action<int> action)`
+
+</td>
+<td>Removes an Action triggered on assembly removal.</td>
+<td>
+
+```cs
+defApi.RemoveOnAssemblyClose(AssemblyClosed);
+
+// elsewhere
+// This won't be triggered anymore.
+void AssemblyClosed(int assemblyId)
+{
+	ShowNotification($"Assembly {assemblyId} closed.");
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RecreateAssembly(int assemblyId)`
+
+</td>
+<td>Removes all blocks from the assembly and queues them for a connection check.<br>This will typically result in an identical assembly.</td>
+<td>
+
+```cs
+if (buttonPressed)
+{
+	defApi.RecreateAssembly(anAssemblyId);
+}
+```
+
+</td>
+	</tr>
+</table>
