@@ -370,7 +370,7 @@ foreach (string defName in defApi.GetAllDefinitions())
 `void RegisterOnPartAdd(string definitionName, Action<int, IMyCubeBlock, bool> action)`
 
 </td>
-<td>Registers an action to be triggered when a part is added.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly placed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>Registers an action to be triggered when a part is added.<br>The action is triggered with the following arguments:<br>-   int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>-   IMyCubeBlock newBlock: The freshly placed block.<br>-   bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
 <td>
 
 ```cs
@@ -392,7 +392,7 @@ void OnPartAdd(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
 `void RegisterOnPartRemove(string definitionName, Action<int, IMyCubeBlock, bool> action)`
 
 </td>
-<td>Registers an action to be triggered when a part is removed.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly removed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>Registers an action to be triggered when a part is removed.<br>The action is triggered with the following arguments:<br>-   int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>-   IMyCubeBlock newBlock: The freshly removed block.<br>-   bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
 <td>
 
 ```cs
@@ -414,7 +414,7 @@ void OnPartRemove(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBloc
 `void RegisterOnPartDestroy(string definitionName, Action<int, IMyCubeBlock, bool> action)`
 
 </td>
-<td>Registers an action to be triggered when a part is destroyed. Triggered immediately after OnPartRemove if a block was destroyed.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly destroyed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>Registers an action to be triggered when a part is destroyed. Triggered immediately after OnPartRemove if a block was destroyed.<br>The action is triggered with the following arguments:<br>-   int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>-   IMyCubeBlock newBlock: The freshly destroyed block.<br>-   bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
 <td>
 
 ```cs
