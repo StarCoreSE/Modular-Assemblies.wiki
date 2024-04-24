@@ -7,7 +7,8 @@ While the DefinitionApi is [best used in the template](), it can also be used st
 To update your version of the DefinitionApi, copy the entire [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/DefinitionApi.cs) into your existing DefinitionApi.cs file and check for broken references.
 
 # API Reference
-All public methods are explained in the DefinitionApi's included documentation, but this reference will provide more details and give examples.
+All public methods are explained in the DefinitionApi's included documentation, but this reference will provide more details and give examples.  
+In examples, `defApi` represents an instance of the DefinitionApi. `"Modular_Fusion"` represents the name of a definition.
 
 ## API Meta
 <table>
@@ -301,6 +302,195 @@ if (defApi.GetContainingAssembly(aBlock, "Modular_Fusion") == -1)
 {
 	ShowNotification("The block is not in an assembly!");
 	defApi.RecreateConnections(aBlock, "Modular_Fusion");
+}
+```
+
+</td>
+	</tr>
+</table>
+
+## Definition Methods
+
+<table>
+	<tr>
+		<td>Object</td><td>Description</td><td>Example</td>
+	</tr>
+	<tr>
+<td>
+
+`string[] RegisterDefinitions(DefinitionDefs.DefinitionContainer definitionContainer)`
+
+</td>
+<td>Registers a set of definitions with Modular Assemblies Framework. Returns an array of newly created definition names.<br>Note - this also registers actions within the definitions.<br>[Read more about definitions here.](https://github.com/StarCoreSE/Modular-Assemblies/wiki/The-Modular-Definition)</td>
+<td>
+
+```cs
+DefinitionContainer StoredDef = ModularDefinition.GetBaseDefinitions();
+ModularDefinition.ModularApi.RegisterDefinitions(StoredDef);
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`bool UnregisterDefinition(string definitionName)`
+
+</td>
+<td>Unregisters a definition and removes all assemblies/parts referencing it. Returns true if the definition exists, and false if it does not.<br>[Read more about definitions here.](https://github.com/StarCoreSE/Modular-Assemblies/wiki/The-Modular-Definition)</td>
+<td>
+
+```cs
+defApi.UnregisterDefinition("Modular_Fusion");
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`string[] GetAllDefinitions()`
+
+</td>
+<td>Returns a list of all registered definition names.</td>
+<td>
+
+```cs
+foreach (string defName in defApi.GetAllDefinitions())
+{
+	ShowMessage("", "Found definition " + defName);
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RegisterOnPartAdd(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Registers an action to be triggered when a part is added.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly placed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>
+
+```cs
+defApi.RegisterOnPartAdd("Modular_Fusion", OnPartAdd);
+
+// later
+
+void OnPartAdd(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RegisterOnPartRemove(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Registers an action to be triggered when a part is removed.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly removed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>
+
+```cs
+defApi.RegisterOnPartRemove("Modular_Fusion", OnPartRemove);
+
+// later
+
+void OnPartRemove(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RegisterOnPartDestroy(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Registers an action to be triggered when a part is destroyed. Triggered immediately after OnPartRemove if a block was destroyed.<br>The action is triggered with the following arguments:<br>    int PhysicalAssemblyId: The unique ID of the assembly containing this block.<br>    IMyCubeBlock newBlock: The freshly destroyed block.<br>    bool IsBaseBlock: If a base block is defined, this value will be true for that subtype.</td>
+<td>
+
+```cs
+defApi.RegisterOnPartDestroy("Modular_Fusion", OnPartDestroy);
+
+// later
+
+void OnPartDestroy(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void UnregisterOnPartAdd(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Unregisters an action to be triggered when a part is placed. The action will not be called anymore if it was previously registered.</td>
+<td>
+
+```cs
+defApi.UnregisterOnPartAdd("Modular_Fusion", OnPartAdd);
+
+// later
+// This function won't get called anymore.
+void OnPartAdd(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void UnregisterOnPartRemove(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Unregisters an action to be triggered when a part is removed. The action will not be called anymore if it was previously registered.</td>
+<td>
+
+```cs
+defApi.UnregisterOnPartRemove("Modular_Fusion", OnPartRemove);
+
+// later
+// This function won't get called anymore.
+void OnPartRemove(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void UnregisterOnPartDestroy(string definitionName, Action<int, IMyCubeBlock, bool> action)`
+
+</td>
+<td>Unregisters an action to be triggered when a part is destroyed. The action will not be called anymore if it was previously registered.</td>
+<td>
+
+```cs
+defApi.UnregisterOnPartDestroy("Modular_Fusion", OnPartDestroy);
+
+// later
+// This function won't get called anymore.
+void OnPartDestroy(int physicalAssemblyId, IMyCubeBlock newBlock, bool isBaseBlock)
+{
+    // do stuff
 }
 ```
 
