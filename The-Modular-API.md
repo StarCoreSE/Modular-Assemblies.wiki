@@ -83,6 +83,79 @@ public override void UpdateAfterSimulation()
 	</tr>
 </table>
 
+## Global Methods
+
+<table>
+	<tr>
+		<td>Object</td><td>Description</td><td>Example</td>
+	</tr>
+	<tr>
+<td>
+
+`bool IsDebug()`
+
+</td>
+<td>Returns true if debug mode is enabled.</td>
+<td>
+
+```cs
+if (defApi.IsDebug())
+{
+    // do stuff
+}
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void Log(string text)`
+
+</td>
+<td>Writes a line to the Modular Assemblies log. %AppData%\Space Engineers\Storage\ModularAssemblies.log<br>Note that all log entries will include your mod's name for ease of debugging.</td>
+<td>
+
+```cs
+defApi.Log("Hello World!");
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void AddChatCommand(string command, string helpText, Action<string[]> onTrigger)`
+
+</td>
+<td>Registers a chat command. Help page is tied into "!md help"<br>The Command parameter is the string that triggers the command. A command that looks like "!md test arg1" would have "test" as its command. <i>Commands are case insensitive.</i><br>The HelpText parameter is displayed whenever "!md help" is run.<br>The OnTrigger action is run whenever the chat command is entered. It has the following parameters:<br>-   string[] Arguments: Space-separated array representing the command input. Includes the command (i.e. "!md test arg1" would return { "test", "arg1" })</td>
+<td>
+
+```cs
+// The below command is triggered with "!md mycommand"
+defApi.AddChatCommand("mycommand", "Does something great.", (args) => ShowMessage("", "/stop"));
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void RemoveChatCommand(string command)`
+
+</td>
+<td>De-registers a chat command. Case-insensitive.</td>
+<td>
+
+```cs
+// The command won't be triggered anymore.
+defApi.RemoveChatCommand("mycommand");
+```
+
+</td>
+	</tr>
+</table>
+
 ## Global Assembly Methods
 
 <table>
