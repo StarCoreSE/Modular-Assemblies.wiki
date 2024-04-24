@@ -3,7 +3,6 @@
 * **[[Client Mod List]]**
 
 ## **Modders**
-* **[[Your First Mod]]**
 * **[[Getting Started with Modular Assemblies]]**
 * **[[The Modular API]]**
 * **[[The Modular Definition]]**
