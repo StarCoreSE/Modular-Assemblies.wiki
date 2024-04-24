@@ -1,10 +1,54 @@
 The Modular Assemblies Definition API (DefinitionApi from here on) is the beating heart of the framework. All communication between client mods and Modular Assemblies goes through it, and it offers several useful functions to ensure your custom assemblies work properly.
 
-# Installation
-While the DefinitionApi is [best used in the template](), it can also be used standalone in your mods. The standalone installation guide [can be found here.]() The template provides a simple project structure for using Modular Assemblies as the focus of your mod and will automatically handle loading your definitions, whereas the standalone DefinitionApi gives you more flexibility in using the framework exactly how your mod demands.
+## Installation
+While the DefinitionApi is best used in the [[Client Mod Template]], it can also be used standalone in your mods. The template provides a simple project structure for using Modular Assemblies as the focus of your mod and will automatically handle loading your definitions, whereas the standalone DefinitionApi gives you more flexibility in using the framework exactly how your mod demands.
 
-# Updating
-To update your version of the DefinitionApi, copy the entire [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/DefinitionApi.cs) into your existing DefinitionApi.cs file and check for broken references.
+Follow the steps below to add the DefinitionApi to your mod:
+1. Copy the [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/ModularDefinitionApi.cs) into your mod's `./Data/Scripts/` subfolder.
+<img src="https://github.com/StarCoreSE/Modular-Assemblies/assets/94058548/e71fff95-0db6-4b47-98cf-783903aed7f7" height=400/>
+
+2. Create a new instance of the DefinitionApi in one of your classes:
+```cs
+[MySessionComponentDescriptor(MyUpdateOrder.AfterSimulation)]
+internal class SessionLogic : MySessionComponentBase
+{
+    public ModularDefinitionApi ModularApi = new ModularDefinitionApi();
+
+    public override void LoadData()
+    {
+
+    }
+}
+```
+
+3. Initialize the API and check if it's ready.
+```cs
+[MySessionComponentDescriptor(MyUpdateOrder.AfterSimulation)]
+internal class SessionLogic : MySessionComponentBase
+{
+    public ModularDefinitionApi ModularApi = new ModularDefinitionApi();
+
+    public override void LoadData()
+    {
+        ModularApi.Init(ModContext); // ModContext is available to all session and gamelogic components.
+    }
+
+    public override void UpdateAfterSimulation()
+    {
+        if (!ModularApi.IsReady)
+            return;
+
+        // do stuff
+    }
+}
+```
+
+4. Use Modular Assemblies to your heart's content.
+
+## Updating
+To update your version of the DefinitionApi, copy the entire [latest API version](https://github.com/StarCoreSE/Modular-Assemblies/blob/main/Data/Scripts/AssemblyScripts/Definitions/ModularDefinitionApi.cs) into your existing DefinitionApi.cs file and check for broken references.
+
+***
 
 # API Reference
 All public methods are explained in the DefinitionApi's included documentation, but this reference will provide more details and give examples.  
