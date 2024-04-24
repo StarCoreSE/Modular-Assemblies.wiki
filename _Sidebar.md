@@ -7,7 +7,7 @@
 * **[[Getting Started with Modular Assemblies]]**
 * **[[The Modular API]]**
 * **[[The Modular Definition]]**
-* **[[Example Mod Walkthrough]]**
+* **[[Client Mod Template]]**
 
 ## **Contributors**
 * **[[Contribution Guide]]**
