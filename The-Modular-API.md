@@ -186,7 +186,7 @@ foreach (IMyCubeBlock block in defApi.GetAllParts())
 `int[] GetAllAssemblies()`
 
 </td>
-<td>Returns an array of all PhysicalAssembly ids in the world..</td>
+<td>Returns an array of all PhysicalAssembly ids in the world.</td>
 <td>
 
 ```cs
