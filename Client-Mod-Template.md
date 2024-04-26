@@ -16,6 +16,7 @@ The Client Mod Template provides an easy way to get started using Modular Assemb
 1. Open `MasterDefinition.cs`. This is where you list each of the definitions you want loaded.<br><br>
     <img src="https://github.com/StarCoreSE/Modular-Assemblies/assets/94058548/9a0fffbd-a63a-466d-ac8d-8b7cb557cec4" height=250/>
 1. For now, minimize Visual Studio and open Space Engineers. Go ahead and create a new world, and stop at the Mods selection screen.
+1. [Subscribe to Modular Assemblies Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3130656054) on the workshop and add it to your world.
 1. Add your new mod to the world by double-clicking on it. It will have a house icon (see below); if you can't find it, go back to Step 2 and make sure you put it in the `Mods` folder.<br><br>
     <img src="https://github.com/StarCoreSE/Modular-Assemblies/assets/94058548/1664bc5d-b6c0-42c4-8c7b-eac77e6148fe" height=500/>
 1. Click `OK` and load the world. You should see a few messages pop up in chat; if not, go back to the previous step.<br><br>
