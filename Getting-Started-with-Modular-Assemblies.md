@@ -5,6 +5,10 @@ Some familiarity with modscripting is expected to make good use of the framework
 With that out of the way, let's get into
 # Using Modular Assemblies
 
+Modular Assemblies uses a definition-based framework system where client mods send a "blueprint" to the framework mod. This is similar to WeaponCore, Orrery Combat Framework, and the like; what's unique about Modular Assemblies is that it expects you to write your own behavior for the assembly. You can read more about definitions here: [[The Modular Definition]]
+
+***
+
 There's two different paths you can take with using Modular Assemblies - through the [[Client Mod Template]] or via [[The Modular API]]. Each has their own advantages and disadvantages.
 
 ### Via Client Mod Template
@@ -14,8 +18,3 @@ A guide to using the Client Mod Template can be found here: <https://github.com/
 ### Via The Modular API
 This method is the least invasive, and only requires instantiating the DefinitionApi. It has the advantage of being easy to drop into existing mods, but you will need to generate and send the definitions yourself.
 A guide to using the Modular DefinitionApi can be found here: <https://github.com/StarCoreSE/Modular-Assemblies/wiki/The-Modular-API>
-
-***
-
-## Definitions
-All Assemblies must reference a definition. You can learn more about them here: <https://github.com/StarCoreSE/Modular-Assemblies/wiki/The-Modular-Definition>
