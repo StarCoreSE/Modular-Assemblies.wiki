@@ -1,4 +1,4 @@
-The Client Mod Template provides an easy way to get started using Modular Assemblies without having to set everything up yourself.
+The Client Mod Template provides an easy way to get started using Modular Assemblies without having to set everything up yourself. If this is your first time working with Modular Assemblies, you should definitely check out [[Getting Started with Modular Assemblies]] first.
 
 # Installation
 1. Download `Visual Studio 2022` from <https://visualstudio.microsoft.com/>.
@@ -20,9 +20,10 @@ The Client Mod Template provides an easy way to get started using Modular Assemb
     <img src="https://github.com/StarCoreSE/Modular-Assemblies/assets/94058548/1664bc5d-b6c0-42c4-8c7b-eac77e6148fe" height=500/>
 1. Click `OK` and load the world. You should see a few messages pop up in chat; if not, go back to the previous step.<br><br>
     ![image](https://github.com/StarCoreSE/Modular-Assemblies/assets/94058548/92556018-bf0a-4a1b-8001-95f9f821c6f9)
+1. If both chat messages showed up, congrats! You're well on the way to creating your own Modular Assemblies Client Mod.  
 
-<br>
+# Next Steps
 
-If both chat messages showed up, congrats! You're well on the way to creating your own Modular Assemblies Client Mod.  
+From here, edit the mod as you see fit. Check out the rest of the wiki for help writing your mod - if you still have questions, make [a new discussion post](https://github.com/StarCoreSE/Modular-Assemblies/discussions/new/choose) and we'll try to help you out.  
 When you end up releasing it, shoot `@aristeas.` a message on discord and I'll make sure to list your mod in the [[Client Mod List]].
 # Good luck, and happy modding!
