@@ -2,7 +2,7 @@
 Modular Assemblies is entirely focused on providing tools to make multiblock structures. If your mod does not use multiblock structures, this is not the framework for you.  
 Some familiarity with modscripting is expected to make good use of the framework; [check out Digi's excellent guide](https://github.com/THDigi/SE-ModScript-Examples/wiki/Quick-Intro-to-Space-Engineers-Modding) if you'd like to learn. Using the framework should be easier than making a new modscript outright, but having a good sense of good practices and what's even possible will make things go much smoother for you.
 
-With that out of the way, let's get into
+With that out of the way, let's get into:
 # Using Modular Assemblies
 
 Modular Assemblies uses a definition-based framework system where client mods send a "blueprint" to the framework mod. This is similar to WeaponCore, Orrery Combat Framework, and the like; what's unique about Modular Assemblies is that it expects you to write your own behavior for the assembly. You can read more about definitions here: [[The Modular Definition]]
