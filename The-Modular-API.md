@@ -370,7 +370,7 @@ if (buttonPressed)
 `T GetAssemblyProperty<T>(int assemblyId, string propertyName)`
 
 </td>
-<td>Returns a given property of an assembly, or null if it could not be found.<br>T must be a byte array, string, bool, or number.<br>See SetAssemblyProperty for a description of Assembly Properties.</td>
+<td>Returns a given property of an assembly, or the default value of T if it could not be found.<br>T must be a byte array, string, bool, or number.<br>See SetAssemblyProperty for a description of Assembly Properties.</td>
 <td>
 
 ```cs
