@@ -364,6 +364,51 @@ if (buttonPressed)
 
 </td>
 	</tr>
+	<tr>
+<td>
+
+`T GetAssemblyProperty<T>(int assemblyId, string propertyName)`
+
+</td>
+<td>Returns a given property of an assembly, or null if it could not be found.<br>T must be a byte array, string, bool, or number.<br>See SetAssemblyProperty for a description of Assembly Properties.</td>
+<td>
+
+```cs
+float maxHeat = defApi.GetAssemblyProperty<float>(anAssemblyId, "MaxHeat");
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`void SetAssemblyProperty<T>(int assemblyId, string propertyName, T value)`
+
+</td>
+<td>Sets a global property of a single assembly. Properties are saved to the assembly, and are accessible by all client mods.<br>T must be a byte array, string, bool, or number.<br>If a property is set to null, its entry is removed.</td>
+<td>
+
+```cs
+defApi.SetAssemblyProperty(anAssemblyId, "MaxHeat", 100);
+```
+
+</td>
+	</tr>
+	<tr>
+<td>
+
+`string[] ListAssemblyProperties(int assemblyId)`
+
+</td>
+<td>Lists all set properties of an assembly.</td>
+<td>
+
+```cs
+string[] allPropertyNames = defApi.ListAssemblyProperties(anAssemblyId);
+```
+
+</td>
+	</tr>
 </table>
 
 ## Per-Part Methods
