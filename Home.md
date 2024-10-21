@@ -1,7 +1,7 @@
 Welcome to the Modular Assemblies wiki!
 
 Here you will find an introduction to using the Modular Assemblies framework - a mod that sets out to put the "Engineer" back into "Space Engineers".  
-Have any questions, comments, concerns, or general feedback? [Create an issue](https://github.com/StarCoreSE/Modular-Assemblies/issues/new/choose) or [join the discord](https://discord.gg/starcore) to get in contact with the authors.  
+Have any questions, comments, concerns, or general feedback? [Create an issue](https://github.com/StarCoreSE/Modular-Assemblies/issues/new/choose) or [join the discord](https://discord.gg/3k3Rq66km7) to get in contact with the authors.  
 
 Workshop Link: <https://steamcommunity.com/sharedfiles/filedetails/?id=3130656054>
 
