@@ -14,4 +14,4 @@
 ## **Other Links**
 * **[Discord](https://www.discord.gg/starcore)**
 * **[Core Mod Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3130656054)**
-* **[Example Mod]()**
+* **[Example Mod](https://github.com/StarCoreSE/Modular-Assemblies-Client-Mod-Template)**
